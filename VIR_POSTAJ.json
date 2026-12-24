@@ -1,0 +1,973 @@
+{
+  "source": "Uporabnikova zbirka, radio.zip",
+  "stations": [
+    {
+      "id": "sloradio-38",
+      "name": "ARS",
+      "url": "http://mp3.rtvslo.si/ars",
+      "logo": "logos/slo-38.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Ars.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-107",
+      "name": "Best FM",
+      "url": "http://live.radio.si/BestFM",
+      "logo": "logos/slo-107.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/BestFM.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-52",
+      "name": "Center 80-a",
+      "url": "http://stream3.radiocenter.si:8064/;stream/1",
+      "logo": "logos/slo-52.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Center80.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-55",
+      "name": "Center Hit",
+      "url": "http://stream3.radiocenter.si:9020",
+      "logo": "logos/slo-55.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/CenterHit.jpg?1694081353",
+      "status": "preveri ročno"
+    },
+    {
+      "id": "sloradio-93",
+      "name": "Center Latin",
+      "url": "http://stream3.radiocenter.si:8200/;stream/1",
+      "logo": "logos/slo-93.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Center.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-54",
+      "name": "Center Love",
+      "url": "http://stream3.radiocenter.si:8060/;stream/1",
+      "logo": "logos/slo-54.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/CenterLove.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-53",
+      "name": "Center Pop",
+      "url": "http://stream3.radiocenter.si:8058/;stream/1",
+      "logo": "logos/slo-53.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/CenterPop.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-94",
+      "name": "Center Top 100",
+      "url": "http://stream3.radiocenter.si:9020/;stream/1",
+      "logo": "logos/slo-94.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Center.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-58",
+      "name": "Center Yu",
+      "url": "http://stream3.radiocenter.si:8100/;stream/1",
+      "logo": "logos/slo-58.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/CenterYU.jpg?1694081353",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-122",
+      "name": "enter.radio",
+      "url": "http://stream.nextmedia.si/proxy/enter_1?mp=/enter",
+      "logo": "logos/slo-122.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/enter-radio.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-3",
+      "name": "Koroški radio",
+      "url": "http://live.radio.si/Koroski",
+      "logo": "logos/slo-3.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/KoroskiRadio.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-4",
+      "name": "MARŠ",
+      "url": "http://frekvenca.eu:8000/radiomars.mp3",
+      "logo": "logos/slo-4.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Mars.jpg?1753798969",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-56",
+      "name": "Mega Mix",
+      "url": "http://stream3.radiocenter.si:8066/;stream/1",
+      "logo": "logos/slo-56.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/MegaMix.jpg?1753798969",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-43",
+      "name": "MMR",
+      "url": "http://mp3.rtvslo.si/mmr",
+      "logo": "logos/slo-43.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Mmr.png?1753798969",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-63",
+      "name": "Murski val",
+      "url": "http://stream.murskival.si/",
+      "logo": "logos/slo-63.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/MurskiVal.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-25",
+      "name": "Primorski val",
+      "url": "https://stream.primorskival.si/",
+      "logo": "logos/slo-25.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/PrimorskiVal.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-14",
+      "name": "Radio 1",
+      "url": "http://live.radio.si/Radio1",
+      "logo": "logos/slo-14.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Radio1.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-72",
+      "name": "Radio 1 80-a",
+      "url": "http://live.radio1.si/Radio80",
+      "logo": "logos/slo-72.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio1_80.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-126",
+      "name": "Radio 1 90-a",
+      "url": "http://live.radio1.si/Radio90",
+      "logo": "logos/slo-126.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio1_90.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-128",
+      "name": "Radio 1 Rock",
+      "url": "http://live.radio1.si/Radio1Rock",
+      "logo": "logos/slo-128.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio1_rock.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-127",
+      "name": "Radio 1 Slo Hiti",
+      "url": "http://live.radio1.si/Radio1SLO",
+      "logo": "logos/slo-127.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio1_slo.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-6",
+      "name": "Radio 94",
+      "url": "http://77.38.12.198:8443/radio94",
+      "logo": "logos/slo-6.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/R94.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-7",
+      "name": "Radio Aktual",
+      "url": "http://stream.radioaktual.si/Aktual",
+      "logo": "logos/slo-7.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-59",
+      "name": "Radio Aktual Dalmacija",
+      "url": "http://live.radio.si/AktualDalmacija",
+      "logo": "logos/slo-59.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-99",
+      "name": "Radio Aktual Galama - Fešta",
+      "url": "http://live.radio.si/AktualGalama",
+      "logo": "logos/slo-99.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-73",
+      "name": "Radio Aktual Kum",
+      "url": "http://stream.radioaktual.si/AktualK",
+      "logo": "logos/slo-73.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-98",
+      "name": "Radio Aktual Nostalgija",
+      "url": "http://live.radio.si/AktualNostalgija",
+      "logo": "logos/slo-98.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-61",
+      "name": "Radio Aktual Obala",
+      "url": "http://stream.radioaktual.si/AktualO",
+      "logo": "logos/slo-61.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-129",
+      "name": "Radio Aktual Romantika",
+      "url": "http://live.radio.si/AktualRomantika",
+      "logo": "logos/slo-129.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-49",
+      "name": "Radio Aktual Studio D",
+      "url": "http://stream.radioaktual.si/AktualD",
+      "logo": "logos/slo-49.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Aktual.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-44",
+      "name": "Radio Antena",
+      "url": "http://live3.infonetmedia.si/Antena",
+      "logo": "logos/slo-44.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Antena.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-124",
+      "name": "Radio Bolfenk",
+      "url": "http://46.122.15.189:8000/radio",
+      "logo": "logos/slo-124.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/bolfenk.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-101",
+      "name": "Radio Brežice EU",
+      "url": "http://n02.radiojar.com/a62vxp5uvueuv",
+      "logo": "logos/slo-101.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Brezice.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-42",
+      "name": "Radio Capodistria",
+      "url": "http://mp3.rtvslo.si/capo",
+      "logo": "logos/slo-42.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Capodistria.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-8",
+      "name": "Radio Capris",
+      "url": "http://stream01.exit.si:8000/live",
+      "logo": "logos/slo-8.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_live.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-81",
+      "name": "Radio Capris 80's",
+      "url": "http://stream01.exit.si:8000/80",
+      "logo": "logos/slo-81.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_80.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-79",
+      "name": "Radio Capris 90's Dance",
+      "url": "http://stream01.exit.si:8000/MEGAMIX",
+      "logo": "logos/slo-79.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_90-dance.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-82",
+      "name": "Radio Capris 90's Pop",
+      "url": "http://stream01.exit.si:8000/90",
+      "logo": "logos/slo-82.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_90-pop.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-133",
+      "name": "Radio Capris Cafe",
+      "url": "http://stream.exit.si/CAFE",
+      "logo": "logos/slo-133.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_cafe.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-136",
+      "name": "Radio Capris Club",
+      "url": "http://stream.exit.si/CLUB",
+      "logo": "logos/slo-136.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_club.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-88",
+      "name": "Radio Capris Dalmacija",
+      "url": "http://stream01.exit.si:8000/DALMACIJA",
+      "logo": "logos/slo-88.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_dalmacija.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-87",
+      "name": "Radio Capris Ex-Yu",
+      "url": "http://stream01.exit.si:8000/EXYU",
+      "logo": "logos/slo-87.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_exyu.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-78",
+      "name": "Radio Capris Hits",
+      "url": "http://stream01.exit.si:8000/HITS",
+      "logo": "logos/slo-78.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_hits.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-134",
+      "name": "Radio Capris Ibiza",
+      "url": "http://stream.exit.si/IBIZA",
+      "logo": "logos/slo-134.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_ibiza.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-110",
+      "name": "Radio Capris in the Mix",
+      "url": "http://stream01.exit.si:8000/INTHEMIX",
+      "logo": "logos/slo-110.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_inthemix.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-137",
+      "name": "Radio Capris Istra",
+      "url": "http://stream.exit.si/ISTRA",
+      "logo": "logos/slo-137.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_istra.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-86",
+      "name": "Radio Capris Ita",
+      "url": "http://stream01.exit.si:8000/ITA",
+      "logo": "logos/slo-86.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_ita.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-83",
+      "name": "Radio Capris Love",
+      "url": "http://stream01.exit.si:8000/LOVE",
+      "logo": "logos/slo-83.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_love.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-135",
+      "name": "Radio Capris Number 1's",
+      "url": "http://stream.exit.si/NO1",
+      "logo": "logos/slo-135.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_no1.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-84",
+      "name": "Radio Capris Poletje",
+      "url": "http://stream01.exit.si:8000/POLETJE",
+      "logo": "logos/slo-84.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_poletje.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-80",
+      "name": "Radio Capris Rock",
+      "url": "http://stream01.exit.si:8000/ROCK",
+      "logo": "logos/slo-80.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_rock.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-85",
+      "name": "Radio Capris Slo",
+      "url": "http://stream01.exit.si:8000/SLO",
+      "logo": "logos/slo-85.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_slo.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-109",
+      "name": "Radio Capris Spomini",
+      "url": "http://stream01.exit.si:8000/SPOMINI",
+      "logo": "logos/slo-109.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/capris_spomini.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-9",
+      "name": "Radio Celje",
+      "url": "http://stream.rgl.si/Celje",
+      "logo": "logos/slo-9.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Celje.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-10",
+      "name": "Radio Center",
+      "url": "http://stream3.radiocenter.si:8000/center",
+      "logo": "logos/slo-10.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Center.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-11",
+      "name": "Radio City",
+      "url": "http://stream1.radiocity.si:8000/CityMp3128.mp3",
+      "logo": "logos/slo-11.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/City.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-51",
+      "name": "Radio Deejay",
+      "url": "http://stream.mister-deejay.com:9010",
+      "logo": "logos/slo-51.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Deejay.png?1790020035",
+      "status": "preveri ročno"
+    },
+    {
+      "id": "sloradio-13",
+      "name": "Radio Ekspres",
+      "url": "http://stream.nextmedia.si/proxy/ekspres1?mp=/stream",
+      "logo": "logos/slo-13.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Ekspres.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-17",
+      "name": "Radio Fantasy",
+      "url": "http://live.radio.si/Fantasy",
+      "logo": "logos/slo-17.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Fantasy.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-125",
+      "name": "Radio Frajer",
+      "url": "http://stream.nextmedia.si/proxy/frajer_1?mp=/frajer?uid=frjweb",
+      "logo": "logos/slo-125.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/frajer.png?1793462654",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-62",
+      "name": "Radio Gorenc",
+      "url": "http://stream.radiogorenc.si:8000/radiogorenc.mp3",
+      "logo": "logos/slo-62.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Gorenc.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-75",
+      "name": "Radio Grom",
+      "url": "http://zvok.ragla.si/retrodab",
+      "logo": "logos/slo-75.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio_grom.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-18",
+      "name": "Radio Hit",
+      "url": "http://live.radio.si/Hit",
+      "logo": "logos/slo-18.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Hit.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-138",
+      "name": "Radio Jugoslavija",
+      "url": "http://s5.radio.co/s5f6124412/listen",
+      "logo": "logos/slo-138.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio_jugoslavija.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-46",
+      "name": "Radio KAOS",
+      "url": "https://stream.radiokaos.info:4433/hls/radiokaos/index.m3u8",
+      "logo": "logos/slo-46.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Kaos.jpg?1790020035",
+      "status": "preveri ročno"
+    },
+    {
+      "id": "sloradio-41",
+      "name": "Radio Koper",
+      "url": "http://mp3.rtvslo.si/rakp",
+      "logo": "logos/slo-41.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Koper.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-45",
+      "name": "Radio Kranj",
+      "url": "http://live4.infonetmedia.si/Kranj",
+      "logo": "logos/slo-45.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Kranj.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-20",
+      "name": "Radio Krka",
+      "url": "http://live.radio.si/Krka",
+      "logo": "logos/slo-20.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Krka.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-112",
+      "name": "Radio M",
+      "url": "http://team-data.ba:8030/listen.pls?sid=1",
+      "logo": "logos/slo-112.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-114",
+      "name": "Radio M Cafe",
+      "url": "http://team-data.ba:8032/listen.pls?sid=1",
+      "logo": "logos/slo-114.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-cafe.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-117",
+      "name": "Radio M Evergreen",
+      "url": "http://team-data.ba:8038/listen.pls?sid=1",
+      "logo": "logos/slo-117.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-evergreen.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-115",
+      "name": "Radio M Ex-Yu",
+      "url": "http://team-data.ba:8034/listen.pls?sid=1",
+      "logo": "logos/slo-115.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-ex-yu.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-118",
+      "name": "Radio M Gym",
+      "url": "http://team-data.ba:8040/listen.pls?sid=1",
+      "logo": "logos/slo-118.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-gym.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-111",
+      "name": "Radio M Love",
+      "url": "https://team-data.ba:9042/listen.pls?sid=1",
+      "logo": "logos/slo-111.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-love.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-116",
+      "name": "Radio M Narodna",
+      "url": "http://team-data.ba:8036/listen.pls?sid=1",
+      "logo": "logos/slo-116.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-narodna.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-113",
+      "name": "Radio M Plus",
+      "url": "http://team-data.ba:8000/listen.pls?sid=1",
+      "logo": "logos/slo-113.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radiom-plus.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-39",
+      "name": "Radio Maribor",
+      "url": "http://mp3.rtvslo.si/rmb",
+      "logo": "logos/slo-39.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Maribor.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-22",
+      "name": "Radio Maxi",
+      "url": "http://live.radio.si/Maxi",
+      "logo": "logos/slo-22.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Maxi.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-23",
+      "name": "Radio Net",
+      "url": "https://stream.radionet.si/stream.ogg",
+      "logo": "logos/slo-23.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/NetFM.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-24",
+      "name": "Radio Ognjišče",
+      "url": "http://live.radio.si/ognjisce.mp3",
+      "logo": "logos/slo-24.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/ognjisce.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-70",
+      "name": "Radio Prlek",
+      "url": "http://86.61.68.81:8000/;stream.nsv&type=mp3",
+      "logo": "logos/slo-70.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Prlek.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-37",
+      "name": "Radio Prvi",
+      "url": "http://mp3.rtvslo.si/ra1",
+      "logo": "logos/slo-37.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Prvi.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-26",
+      "name": "Radio Ptuj",
+      "url": "http://live.radio.si/Ptuj",
+      "logo": "logos/slo-26.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Ptuj.jpg?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-27",
+      "name": "Radio Robin",
+      "url": "http://live.radio.si/Robin",
+      "logo": "logos/slo-27.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Robin.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-28",
+      "name": "Radio Rogla",
+      "url": "http://193.105.67.24:8010/stream",
+      "logo": "logos/slo-28.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Rogla.png?1793552274",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-29",
+      "name": "Radio Salomon",
+      "url": "http://live.radio.si/Salomon",
+      "logo": "logos/slo-29.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Salomon.png?1793462945",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-40",
+      "name": "Radio Si",
+      "url": "http://mp3.rtvslo.si/rsi",
+      "logo": "logos/slo-40.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/RadioSi.jpg?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-90",
+      "name": "Radio Sloven'c",
+      "url": "http://89.142.192.172/live",
+      "logo": "logos/slo-90.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/slovenc.png?1790020035",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-48",
+      "name": "Radio Sora",
+      "url": "http://radio-sora.si:8000/radio-sora.mp3",
+      "logo": "logos/slo-48.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Sora.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-30",
+      "name": "Radio Sraka",
+      "url": "https://sraka.siradiostream.net",
+      "logo": "logos/slo-30.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Sraka.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-31",
+      "name": "Radio Študent",
+      "url": "http://kruljo.radiostudent.si:8000/hiq.m3u",
+      "logo": "logos/slo-31.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Student.png?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-76",
+      "name": "Radio Terminal",
+      "url": "https://air.radioterminal.si/live",
+      "logo": "logos/slo-76.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Terminal.png?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-89",
+      "name": "Radio Tomi",
+      "url": "http://93.103.130.12/tomi.mp3",
+      "logo": "logos/slo-89.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Tomi.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-32",
+      "name": "Radio Triglav",
+      "url": "http://live4.infonetmedia.si/Triglav",
+      "logo": "logos/slo-32.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Triglav.png?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-123",
+      "name": "Radio Univox",
+      "url": "http://solid33.streamupsolutions.com/proxy/vtmpasiq?mp=/stream",
+      "logo": "logos/slo-123.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/univox.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-50",
+      "name": "Radio Velenje",
+      "url": "http://live.radio.si/Velenje",
+      "logo": "logos/slo-50.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/radio_velenje.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-33",
+      "name": "Radio Veseljak",
+      "url": "http://stream.radioveseljak.si/Veseljak",
+      "logo": "logos/slo-33.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Veseljak.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-131",
+      "name": "Radio Veseljak Hiti",
+      "url": "http://live.radio.si/VeseljakHiti",
+      "logo": "logos/slo-131.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/veseljak-hiti.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-130",
+      "name": "Radio Veseljak Pumpa",
+      "url": "http://live.radio.si/VeseljakPumpa",
+      "logo": "logos/slo-130.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/veseljakpumpa.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-132",
+      "name": "Radio Veseljak Zlati zvoki",
+      "url": "http://live.radio.si/VeseljakZlatiZvoki",
+      "logo": "logos/slo-132.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/veseljak-zlati-zvoki.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-91",
+      "name": "Radio Vrabček",
+      "url": "http://live.1chi.si/vrabcek",
+      "logo": "logos/slo-91.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Vrabcek.png?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-139",
+      "name": "Retro Radio 80 & 90",
+      "url": "http://zvok.ragla.si/rr8090",
+      "logo": "logos/slo-139.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_8090.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-140",
+      "name": "Retro Radio Azzurro",
+      "url": "http://zvok.ragla.si/rrazz",
+      "logo": "logos/slo-140.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_azzurro.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-141",
+      "name": "Retro Radio Blues Rock",
+      "url": "http://zvok.ragla.si/rrblur",
+      "logo": "logos/slo-141.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_bluesrock.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-142",
+      "name": "Retro Radio Country",
+      "url": "http://zvok.ragla.si/rrcou",
+      "logo": "logos/slo-142.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_country.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-149",
+      "name": "Retro Radio Dur",
+      "url": "http://zvok.ragla.si/rr",
+      "logo": "logos/slo-149.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_dur.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-143",
+      "name": "Retro Radio Evergreen",
+      "url": "http://zvok.ragla.si/rregr",
+      "logo": "logos/slo-143.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_evergreen.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-144",
+      "name": "Retro Radio Latino",
+      "url": "http://zvok.ragla.si/rrlat",
+      "logo": "logos/slo-144.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_latino.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-145",
+      "name": "Retro Radio MotoSapiens",
+      "url": "http://zvok.ragla.si/rrms",
+      "logo": "logos/slo-145.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_motosapiens.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-146",
+      "name": "Retro Radio Oldies",
+      "url": "http://zvok.ragla.si/rrold",
+      "logo": "logos/slo-146.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_oldies.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-147",
+      "name": "Retro Radio Slo-pop & kant.",
+      "url": "http://zvok.ragla.si/rrprk",
+      "logo": "logos/slo-147.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_kantavtor.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-148",
+      "name": "Retro Radio Slovenija - Zlata leta",
+      "url": "http://zvok.ragla.si/rrzlal",
+      "logo": "logos/slo-148.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/retro_slovenija.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-57",
+      "name": "Rock Radio",
+      "url": "http://stream.rockradio.si:9034/;stream/1",
+      "logo": "logos/slo-57.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Rock.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-104",
+      "name": "Rock Radio Best Ballads",
+      "url": "http://stream.rockradio.si:9036/;stream/1",
+      "logo": "logos/slo-104.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Rock_best_ballads.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-103",
+      "name": "Rock Radio Classics",
+      "url": "http://stream.rockradio.si:9042/;stream/1",
+      "logo": "logos/slo-103.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Rock_classics.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-102",
+      "name": "Rock Radio Hard & Heavy",
+      "url": "http://stream.rockradio.si:9040/;stream/1",
+      "logo": "logos/slo-102.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Rock_hard_heavy.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-121",
+      "name": "STUDIO-S",
+      "url": "http://31.15.234.118:8000",
+      "logo": "logos/slo-121.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/studio-s.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-34",
+      "name": "Štajerski val",
+      "url": "http://stream.stajerskival.si:8004/;.mp3",
+      "logo": "logos/slo-34.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/StajerskiVal.png?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-120",
+      "name": "Toti Radio",
+      "url": "http://live.radio.si/Toti",
+      "logo": "logos/slo-120.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Toti.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-36",
+      "name": "Val 202",
+      "url": "http://mp3.rtvslo.si/val202",
+      "logo": "logos/slo-36.jpg",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/Val202.jpg?1793918232",
+      "status": "deluje"
+    },
+    {
+      "id": "sloradio-35",
+      "name": "Zeleni val",
+      "url": "http://jurepeterka.radioca.st",
+      "logo": "logos/slo-35.png",
+      "originalLogo": "https://iphone.jernej.org/sloradio/icons/ZeleniVal.png?1793918232",
+      "status": "deluje"
+    }
+  ]
+}
